@@ -1,80 +1,78 @@
 # AI Personal Assistant
 
-A web app built with Python, Flask, and the OpenAI API. Ask questions and summarize emails.
+A Python web app that uses the OpenAI API to answer questions and summarize emails.
+Ideal for quick answers and for understanding long emails at a glance.
 
 ## Features
 
-- Ask any question and get an AI-generated answer
-- Paste an email and get a 2-3 sentence summary
-- Simple, clean web interface
-
-## Tech Stack
-
-- **Backend:** Python, Flask
-- **AI:** OpenAI API (Responses API)
-- **Frontend:** HTML, CSS, JavaScript
+- 🤖 **AI-Powered:** uses OpenAI GPT for answers and summaries
+- 💬 **Ask Anything:** type a question and get an instant response
+- 📧 **Email Summarizer:** paste an email and get a 2-3 sentence summary
+- 🎨 **Web Interface:** simple, clean UI built with Flask, HTML, CSS, and JavaScript
+- ⏳ **Live Status:** shows a loading message while the AI is working
 
 ## Getting Started
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/ai-personal-assistant.git
+git clone https://github.com/devgandhi01/ai-personal-assistant.git
 cd ai-personal-assistant
 ```
 
-### 2. Create a virtual environment
-
-```bash
-python -m venv venv
-
-# Windows
-venv\Scripts\activate
-
-# macOS / Linux
-source venv/bin/activate
-```
-
-### 3. Install dependencies
+### 2. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Set up environment variables
+### 3. Set up your OpenAI API key
 
-Copy `.env.example` to a new file named `.env` and add your OpenAI API key:
+Create a `.env` file in the project root:
+
+```bash
+cp .env.example .env
+```
+
+Edit `.env` and add your OpenAI API key:
 
 ```
 OPENAI_API_KEY=your_openai_api_key_here
 ```
 
-You can get a key from the [OpenAI dashboard](https://platform.openai.com/api-keys).
+Get your API key from the [OpenAI Platform](https://platform.openai.com/api-keys).
 
-### 5. Run the app
+## Usage
+
+1. Start the Flask server:
 
 ```bash
 python main.py
 ```
 
-Open http://127.0.0.1:5000 in your browser.
+2. Open your browser and go to:
+
+```
+http://localhost:5000
+```
+
+3. Type a question and click **Ask**, or paste an email and click **Summarize**.
 
 ## Project Structure
 
 ```
+ai-personal-assistant/
 ├── main.py            # Flask app and routes
-├── templates/         # HTML templates
-├── static/            # CSS
-├── requirements.txt
-└── .env.example
+├── templates/
+│   └── index.html     # Web page
+├── static/
+│   └── style.css      # Styling
+├── requirements.txt   # Dependencies
+└── .env.example       # Environment variable template
 ```
 
-## Future Improvements
+## Tech Stack
 
-- Save chat history in a database
-- Add user accounts
-- Support more AI tasks (translation, rewriting, etc.)
-
-## Note
-
-The app runs in Flask debug mode for development. Do not use debug mode in production.
+- Python, Flask
+- OpenAI API
+- HTML, CSS, JavaScript
